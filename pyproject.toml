@@ -1,0 +1,16 @@
+[project]
+name = "mcp-blackboard-graph"
+version = "0.1.0"
+description = "MCP server for multi-agent coordination via shared graph - nodes with messages, notes, and status"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0"]
+
+[project.scripts]
+mcp-blackboard-graph = "mcp_blackboard_graph.main:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mcp_blackboard_graph"]
