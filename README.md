@@ -4,6 +4,8 @@ This takes the form of a directed graph. You can send messages to nodes.
 
 This is a relative general structure but could be used for a tree of tasks.
 
+This is pure AI-generated code - review before use.
+
 
 ## Installation
 pipx install mcp-blackboard-graph
